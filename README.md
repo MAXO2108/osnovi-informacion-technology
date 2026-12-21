@@ -1,1 +1,1 @@
-# osnovi-informacion-technology
+# osnovi-information-technology
